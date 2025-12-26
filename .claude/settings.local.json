@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xcrun simctl:*)",
+      "Bash(rm:*)",
+      "Bash(xcodebuild clean:*)",
+      "Bash(npx react-native run-ios:*)"
+    ]
+  }
+}
