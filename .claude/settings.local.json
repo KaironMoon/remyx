@@ -4,7 +4,11 @@
       "Bash(xcrun simctl:*)",
       "Bash(rm:*)",
       "Bash(xcodebuild clean:*)",
-      "Bash(npx react-native run-ios:*)"
+      "Bash(npx react-native run-ios:*)",
+      "Bash(npm install:*)",
+      "Bash(bundle exec pod install:*)",
+      "Bash(npm run ios:*)",
+      "Bash(npx tsc --noEmit)"
     ]
   }
 }
